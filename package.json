@@ -1,0 +1,13 @@
+{
+  "name": "itagold-discord-bot",
+  "version": "1.0.0",
+  "description": "Discord bot for ItagGold voice channel monitoring",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3"
+  }
+}
